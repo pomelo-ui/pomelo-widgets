@@ -3,7 +3,7 @@ name = "pomelo-widgets"
 version = "0.1.0"
 edition = "2021"
 description = "The widgets our apps share: one key table, one palette and one geometry for all of them"
-license = "GPL-3.0-only"
+license = "Apache-2.0"
 
 # A member of the workspace one directory up (`vendor/Cargo.toml`), not a project of its own: the
 # libraries we own are built and tested together there, against the same fork of iced the firmware
